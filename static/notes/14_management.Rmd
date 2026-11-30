@@ -12,25 +12,27 @@ output: pdf_document
 # Adaptive management cycle
 
 - adaptive management: approach for resource management by learning from management outcomes
-- exploring alternative management outcomes is key, incorporates contrasting stakeholder views
+- exploring alternative management strategies is key, incorporates contrasting stakeholder views
 - particularly useful when uncertain about appropriate management strategy
 - must have commitment to long-term assessment (not good for short or standalone decision making)
 
 ![](management.png)
 
-Assess and define objectives -> develop hypotheses and models -> implement management actions -> monitor population response -> evaluate and update
+Define objectives -> develop hypotheses and models -> implement management actions -> monitor population response -> evaluate
 
-## Assess and define objectives
+## Define objectives
 
-- what outcomes?
+- what are the desired outcomes?
 - must have stakeholder support
 - use pre-existing methods/processes
-- SMART goals
+- specific, realistic, time-sensitive goals
   
 ## Develop hypotheses and models
 
 - what processes determine outcomes?
 - competing hypotheses, suite of models
+  + best predictive model =/= best management outcome
+  + extreme conditions *best predictive model may not be best for extreme conditions*
 - consider life history, environmental variation, species interactions
 
 ## Implement management actions
@@ -45,13 +47,11 @@ Assess and define objectives -> develop hypotheses and models -> implement manag
   
 ## Monitor population response
 
-- what happened after management?
+- what happened after interventions?
 - comparison of predicted vs. observed responses
-- assessment
-  + PVA
-  + costs
-  
-## Evaluate and update
+- PVA
+
+## Evaluate
 
 - what should change?
 - consider
@@ -63,16 +63,8 @@ Assess and define objectives -> develop hypotheses and models -> implement manag
 
 *question: why might adaptive management be hard to do?*
 
-- institutional barriers (money, competing interests, legal issues)
+- money
+- competing interests between stakeholders
+- institutional/legal issues
 - long-term commitment
-
-# Example: reintroduction of endangered salt marsh plant
-
-| Step | example |
-|---|---|
-| Assess and define objectives |  |
-| Develop hypotheses and models |  |
-| Implement management actions |  |
-| Monitor population response |  |
-| Evaluate and update |  |
 

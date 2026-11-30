@@ -3,3 +3,7 @@ title: "Discussion questions: Armstrong et al. 2007"
 output: html_document
 ---
 
+* Together we'll identify the steps of the adaptive management cycle in this case study (i.e., identify their objectives, hypotheses, management treatments, etc).
+
+* This is a case study of adaptive management in a reintroduced bird population. What might be the same or different for a reintroduced plant species?
+
